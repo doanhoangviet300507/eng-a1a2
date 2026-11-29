@@ -1,0 +1,141 @@
+{
+  "id": "gioi-thieu-ban-than",
+  "version": "lesson.ui.v1",
+  "topic": "Giới thiệu bản thân",
+  "title": "Giới thiệu bản thân với am, is, are",
+  "slides": [
+    {
+      "type": "intro",
+      "title": "Hôm nay bạn sẽ tự giới thiệu được",
+      "goals": [
+        "Nói tên và nghề của mình",
+        "Chọn đúng am, is hay are",
+        "Ghép được một câu hoàn chỉnh"
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Ba chữ, cùng một nghĩa “là”",
+      "body": "Tiếng Anh đổi chữ “là” tùy theo người được nói tới.\nI đi với am.\nHe, she, it đi với is.\nYou, we, they đi với are.",
+      "tip": "Cứ nhớ cặp “I am” trước. Nó chỉ dùng cho chính bạn."
+    },
+    {
+      "type": "examples",
+      "title": "Nghe và nói theo",
+      "sentences": [
+        {
+          "vi": "Tôi là Lan.",
+          "chunks": [
+            {
+              "en": "I",
+              "vi": "tôi",
+              "role": "who"
+            },
+            {
+              "en": "am",
+              "vi": "là",
+              "role": "verb"
+            },
+            {
+              "en": "Lan",
+              "vi": "Lan",
+              "role": "rest"
+            }
+          ]
+        },
+        {
+          "vi": "Cô ấy là y tá.",
+          "chunks": [
+            {
+              "en": "She",
+              "vi": "cô ấy",
+              "role": "who"
+            },
+            {
+              "en": "is",
+              "vi": "là",
+              "role": "verb"
+            },
+            {
+              "en": "a nurse",
+              "vi": "một y tá",
+              "role": "rest"
+            }
+          ]
+        },
+        {
+          "vi": "Chúng tôi đến từ Huế.",
+          "chunks": [
+            {
+              "en": "We",
+              "vi": "chúng tôi",
+              "role": "who"
+            },
+            {
+              "en": "are",
+              "vi": "là",
+              "role": "verb"
+            },
+            {
+              "en": "from Hue",
+              "vi": "từ Huế",
+              "role": "rest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "I ___ a driver.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": 0,
+      "why": "Người nói là “I” nên dùng “am”."
+    },
+    {
+      "type": "fill",
+      "prompt": "Điền am, is hoặc are",
+      "before": "He",
+      "after": "my friend.",
+      "accept": [
+        "is"
+      ],
+      "why": "“He” (anh ấy) đi với “is”."
+    },
+    {
+      "type": "quiz",
+      "question": "They ___ happy.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": 1,
+      "why": "“They” là nhiều người nên dùng “are”."
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ghép câu: Tôi là giáo viên.",
+      "words": [
+        "I",
+        "am",
+        "a",
+        "teacher"
+      ],
+      "why": "Thứ tự là: ai, rồi “am”, rồi mình là gì."
+    },
+    {
+      "type": "summary",
+      "title": "Bạn vừa học được",
+      "points": [
+        "I am …",
+        "He / She / It is …",
+        "You / We / They are …"
+      ]
+    }
+  ]
+}

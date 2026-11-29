@@ -6,11 +6,11 @@ Next.js (Vercel) · Supabase (Auth, Postgres, Storage) · Claude API
 ```bash
 cp .env.example .env.local      # điền khóa DEV
 npm install
-npm run dev                     # http://localhost:3000 → /lesson/preview
+npm run dev                     # http://localhost:3000 (giao diện "Mở lời", dữ liệu giả)
 ```
 
 ## Đăng lên GitHub Pages
-Push vào `main`; workflow `pages` tự build web tĩnh và đăng. Bản này không có API phía server, chat dùng dữ liệu mẫu.
+Push vào `main`; workflow `pages` tự build web tĩnh và đăng. Bản này không có API phía server; giao diện chạy bằng dữ liệu giả (`lib/api/mock.ts`, bài mẫu ở `samples/ui/`, schema `schemas/lesson.ts`). Chưa hợp nhất với `lesson.v1`.
 
 ## Kiểm tra (giống CI)
 ```bash

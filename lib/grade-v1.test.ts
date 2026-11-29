@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { gradeExercise, normalizeAnswer } from "./grade";
+import { gradeExercise, normalizeAnswer } from "./grade-v1";
 import { parseLesson } from "./lesson-schema";
 import sample from "../samples/lesson_a1_to_be_intro.json";
 

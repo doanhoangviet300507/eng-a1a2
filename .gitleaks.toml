@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[allowlist]
+description = "File mẫu chỉ chứa placeholder"
+paths = ['''\.env\.example$''']

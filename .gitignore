@@ -1,0 +1,28 @@
+# deps & build
+node_modules/
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# env & secrets — KHÔNG BAO GIỜ commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# supabase local
+supabase/.temp/
+supabase/.branches/
+
+# misc
+_backup_truoc_khi_sua/
+mo-loi-frontend/
+*.zip
+.DS_Store
+npm-debug.log*
+coverage/
+.vercel

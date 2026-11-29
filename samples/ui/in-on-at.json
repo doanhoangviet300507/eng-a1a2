@@ -1,0 +1,130 @@
+{
+  "id": "in-on-at",
+  "version": "lesson.ui.v1",
+  "topic": "Phân biệt in, on, at",
+  "title": "Nói thời gian với in, on, at",
+  "slides": [
+    {
+      "type": "intro",
+      "title": "Hôm nay bạn sẽ hết lẫn in, on, at",
+      "goals": [
+        "Nói giờ hẹn",
+        "Nói thứ trong tuần",
+        "Nói tháng và năm"
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Từ nhỏ đến lớn",
+      "body": "at dùng cho giờ.\non dùng cho ngày.\nin dùng cho tháng, năm.",
+      "tip": "Mốc càng dài thì càng nghiêng về “in”."
+    },
+    {
+      "type": "examples",
+      "title": "Nghe và nói theo",
+      "sentences": [
+        {
+          "vi": "Tôi thức dậy lúc 6 giờ.",
+          "chunks": [
+            {
+              "en": "I",
+              "vi": "tôi",
+              "role": "who"
+            },
+            {
+              "en": "wake up",
+              "vi": "thức dậy",
+              "role": "verb"
+            },
+            {
+              "en": "at six",
+              "vi": "lúc 6 giờ",
+              "role": "rest"
+            }
+          ]
+        },
+        {
+          "vi": "Chúng tôi gặp nhau vào thứ Hai.",
+          "chunks": [
+            {
+              "en": "We",
+              "vi": "chúng tôi",
+              "role": "who"
+            },
+            {
+              "en": "meet",
+              "vi": "gặp",
+              "role": "verb"
+            },
+            {
+              "en": "on Monday",
+              "vi": "vào thứ Hai",
+              "role": "rest"
+            }
+          ]
+        },
+        {
+          "vi": "Cô ấy sinh vào tháng Năm.",
+          "chunks": [
+            {
+              "en": "She",
+              "vi": "cô ấy",
+              "role": "who"
+            },
+            {
+              "en": "was born",
+              "vi": "được sinh ra",
+              "role": "verb"
+            },
+            {
+              "en": "in May",
+              "vi": "vào tháng Năm",
+              "role": "rest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "See you ___ 8 o'clock.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": 2,
+      "why": "Giờ cụ thể dùng “at”."
+    },
+    {
+      "type": "fill",
+      "prompt": "Điền in, on hoặc at",
+      "before": "I work",
+      "after": "Sunday.",
+      "accept": [
+        "on"
+      ],
+      "why": "Thứ trong tuần dùng “on”."
+    },
+    {
+      "type": "quiz",
+      "question": "My birthday is ___ June.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "answer": 0,
+      "why": "Tháng dùng “in”."
+    },
+    {
+      "type": "summary",
+      "title": "Ba mốc cần nhớ",
+      "points": [
+        "at + giờ",
+        "on + ngày",
+        "in + tháng, năm"
+      ]
+    }
+  ]
+}

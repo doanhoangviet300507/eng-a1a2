@@ -1,0 +1,131 @@
+{
+  "id": "di-ca-phe",
+  "version": "lesson.ui.v1",
+  "topic": "Giao tiếp đi cà phê",
+  "title": "Gọi đồ uống ở quán cà phê",
+  "slides": [
+    {
+      "type": "intro",
+      "title": "Hôm nay bạn sẽ gọi được một ly cà phê",
+      "goals": [
+        "Mở lời lịch sự",
+        "Nói món và cỡ ly",
+        "Hỏi giá"
+      ]
+    },
+    {
+      "type": "explain",
+      "title": "Câu mở đầu dễ nhất",
+      "body": "Muốn gọi món, bạn nói “Can I have …, please?”\nNghĩa là “Cho tôi … nhé”.",
+      "tip": "Thêm “please” ở cuối để nghe nhẹ nhàng."
+    },
+    {
+      "type": "examples",
+      "title": "Nghe và nói theo",
+      "sentences": [
+        {
+          "vi": "Cho tôi một ly cà phê sữa nhé.",
+          "chunks": [
+            {
+              "en": "Can I",
+              "vi": "cho tôi",
+              "role": "who"
+            },
+            {
+              "en": "have",
+              "vi": "lấy",
+              "role": "verb"
+            },
+            {
+              "en": "a milk coffee, please?",
+              "vi": "một cà phê sữa nhé",
+              "role": "rest"
+            }
+          ]
+        },
+        {
+          "vi": "Bao nhiêu tiền?",
+          "chunks": [
+            {
+              "en": "How much",
+              "vi": "bao nhiêu",
+              "role": "rest"
+            },
+            {
+              "en": "is",
+              "vi": "là",
+              "role": "verb"
+            },
+            {
+              "en": "it?",
+              "vi": "nó",
+              "role": "who"
+            }
+          ]
+        },
+        {
+          "vi": "Tôi uống tại quán.",
+          "chunks": [
+            {
+              "en": "I",
+              "vi": "tôi",
+              "role": "who"
+            },
+            {
+              "en": "will drink",
+              "vi": "sẽ uống",
+              "role": "verb"
+            },
+            {
+              "en": "it here",
+              "vi": "tại đây",
+              "role": "rest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "Bạn muốn gọi trà. Câu nào lịch sự nhất?",
+      "options": [
+        "Tea.",
+        "Can I have a tea, please?",
+        "Give tea."
+      ],
+      "answer": 1,
+      "why": "Câu có “Can I have” và “please” nghe lịch sự."
+    },
+    {
+      "type": "fill",
+      "prompt": "Điền từ còn thiếu để hỏi giá",
+      "before": "How",
+      "after": "is it?",
+      "accept": [
+        "much"
+      ],
+      "why": "Hỏi giá dùng “How much”."
+    },
+    {
+      "type": "arrange",
+      "prompt": "Ghép câu: Cho tôi một ly nước nhé.",
+      "words": [
+        "Can",
+        "I",
+        "have",
+        "water,",
+        "please?"
+      ],
+      "why": "Bắt đầu bằng “Can I have”, kết thúc bằng “please”."
+    },
+    {
+      "type": "summary",
+      "title": "Mang ra quán dùng ngay",
+      "points": [
+        "Can I have …, please?",
+        "How much is it?",
+        "Thank you!"
+      ]
+    }
+  ]
+}
