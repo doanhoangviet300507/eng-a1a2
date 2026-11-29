@@ -9,6 +9,9 @@ npm install
 npm run dev                     # http://localhost:3000 → /lesson/preview
 ```
 
+## Đăng lên GitHub Pages
+Push vào `main`; workflow `pages` tự build web tĩnh và đăng. Bản này không có API phía server, chat dùng dữ liệu mẫu.
+
 ## Kiểm tra (giống CI)
 ```bash
 npm run lint && npm run typecheck && npm test && npm run validate:samples && npm run build
