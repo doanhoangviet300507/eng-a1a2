@@ -1,0 +1,483 @@
+{
+  "$ref": "#/definitions/Lesson",
+  "definitions": {
+    "Lesson": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "const": "1.0.0"
+        },
+        "lesson_key": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "A1",
+            "A2"
+          ]
+        },
+        "topic_id": {
+          "type": "string",
+          "pattern": "^T\\d{2}$"
+        },
+        "grammar_point_id": {
+          "type": "string",
+          "pattern": "^G\\d{3}$"
+        },
+        "title_vi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "estimated_minutes": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 15
+        },
+        "slides": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "title"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "heading_vi": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "subheading_en": {
+                    "type": "string",
+                    "maxLength": 80
+                  },
+                  "goal_vi": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 160
+                  }
+                },
+                "required": [
+                  "type",
+                  "id",
+                  "heading_vi",
+                  "goal_vi"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "explain"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "heading_vi": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "body_vi": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 600
+                  },
+                  "pattern_table": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "maxLength": 40
+                      },
+                      "minItems": 2,
+                      "maxItems": 4
+                    },
+                    "maxItems": 8
+                  },
+                  "common_mistake_vi": {
+                    "type": "string",
+                    "maxLength": 300
+                  }
+                },
+                "required": [
+                  "type",
+                  "id",
+                  "heading_vi",
+                  "body_vi"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "example"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "heading_vi": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "examples": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "en": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 120
+                        },
+                        "vi": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 160
+                        },
+                        "audio": {
+                          "type": "object",
+                          "properties": {
+                            "text": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 200
+                            },
+                            "storage_path": {
+                              "type": [
+                                "string",
+                                "null"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "text",
+                            "storage_path"
+                          ],
+                          "additionalProperties": false
+                        }
+                      },
+                      "required": [
+                        "en",
+                        "vi"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1,
+                    "maxItems": 5
+                  }
+                },
+                "required": [
+                  "type",
+                  "id",
+                  "heading_vi",
+                  "examples"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "exercise"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "exercise": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "type": "string",
+                            "const": "mcq"
+                          },
+                          "prompt_vi": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "sentence_en": {
+                            "type": "string",
+                            "maxLength": 120
+                          },
+                          "options": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 60
+                            },
+                            "minItems": 2,
+                            "maxItems": 4
+                          },
+                          "answer_index": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 3
+                          },
+                          "explanation_vi": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 300
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "prompt_vi",
+                          "options",
+                          "answer_index",
+                          "explanation_vi"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "type": "string",
+                            "const": "fill_blank"
+                          },
+                          "prompt_vi": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "sentence_en": {
+                            "type": "string",
+                            "pattern": "^[^_]*___[^_]*$"
+                          },
+                          "accepted_answers": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 40
+                            },
+                            "minItems": 1,
+                            "maxItems": 5
+                          },
+                          "explanation_vi": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 300
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "prompt_vi",
+                          "sentence_en",
+                          "accepted_answers",
+                          "explanation_vi"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "type": "string",
+                            "const": "translate_vi_en"
+                          },
+                          "prompt_vi": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 200
+                          },
+                          "source_vi": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 160
+                          },
+                          "reference_answers": {
+                            "type": "array",
+                            "items": {
+                              "type": "string",
+                              "minLength": 1,
+                              "maxLength": 160
+                            },
+                            "minItems": 1,
+                            "maxItems": 5
+                          },
+                          "explanation_vi": {
+                            "type": "string",
+                            "minLength": 1,
+                            "maxLength": 300
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "prompt_vi",
+                          "source_vi",
+                          "reference_answers",
+                          "explanation_vi"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "type",
+                  "id",
+                  "exercise"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "say_it"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "heading_vi": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "sentences": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "text": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 200
+                        },
+                        "storage_path": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "text",
+                        "storage_path"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "minItems": 1,
+                    "maxItems": 4
+                  }
+                },
+                "required": [
+                  "type",
+                  "id",
+                  "heading_vi",
+                  "sentences"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "const": "summary"
+                  },
+                  "id": {
+                    "type": "string"
+                  },
+                  "heading_vi": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "points_vi": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 160
+                    },
+                    "minItems": 1,
+                    "maxItems": 5
+                  }
+                },
+                "required": [
+                  "type",
+                  "id",
+                  "heading_vi",
+                  "points_vi"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "minItems": 6,
+          "maxItems": 8
+        },
+        "meta": {
+          "type": "object",
+          "properties": {
+            "prompt_version": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            },
+            "source_chunk_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "authored_by": {
+              "type": "string",
+              "enum": [
+                "ai",
+                "human"
+              ]
+            }
+          },
+          "required": [
+            "prompt_version",
+            "model",
+            "source_chunk_ids",
+            "authored_by"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "lesson_key",
+        "level",
+        "topic_id",
+        "grammar_point_id",
+        "title_vi",
+        "estimated_minutes",
+        "slides",
+        "meta"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://schemas.eng-a1a2.local/lesson.v1.json",
+  "title": "lesson.v1",
+  "description": "Schema bài học v1. Ràng buộc chéo (đúng 3 bài tập, slide đầu là title, id không trùng) chỉ kiểm tra ở zod — xem lib/lesson-schema.ts."
+}

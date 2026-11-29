@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0.0",
+  "lesson_key": "a1_t01_g001_to_be_intro",
+  "level": "A1",
+  "topic_id": "T01",
+  "grammar_point_id": "G001",
+  "title_vi": "Động từ to be: am / is / are — Giới thiệu bản thân",
+  "estimated_minutes": 8,
+  "slides": [
+    {
+      "type": "title",
+      "id": "s1",
+      "heading_vi": "Giới thiệu bản thân với am / is / are",
+      "subheading_en": "I am Lan. I am a teacher.",
+      "goal_vi": "Sau bài này, bạn nói được tên, nghề nghiệp và quê của mình bằng 3 câu tiếng Anh đơn giản."
+    },
+    {
+      "type": "explain",
+      "id": "s2",
+      "heading_vi": "Ai đi với am, is hay are?",
+      "body_vi": "Trong tiếng Việt ta nói \"Tôi là Lan\", \"Anh ấy là kỹ sư\" — chữ \"là\" không đổi. Trong tiếng Anh, chữ \"là\" thay đổi theo người nói tới: I đi với am; he, she, it và một người/một vật đi với is; you, we, they và nhiều người đi với are.",
+      "pattern_table": [
+        ["I", "am", "I am Lan."],
+        ["He / She / It", "is", "She is a nurse."],
+        ["You / We / They", "are", "We are friends."]
+      ],
+      "common_mistake_vi": "Người Việt hay bỏ quên to be: nói \"I teacher\" thay vì \"I am a teacher\". Trong tiếng Anh, câu giới thiệu luôn cần am / is / are."
+    },
+    {
+      "type": "example",
+      "id": "s3",
+      "heading_vi": "Nghe và xem ví dụ",
+      "examples": [
+        {
+          "en": "I am Minh.",
+          "vi": "Tôi là Minh.",
+          "audio": { "text": "I am Minh.", "storage_path": null }
+        },
+        {
+          "en": "I am a teacher.",
+          "vi": "Tôi là giáo viên.",
+          "audio": { "text": "I am a teacher.", "storage_path": null }
+        },
+        {
+          "en": "I am from Da Nang.",
+          "vi": "Tôi đến từ Đà Nẵng.",
+          "audio": { "text": "I am from Da Nang.", "storage_path": null }
+        },
+        {
+          "en": "She is my friend. She is a doctor.",
+          "vi": "Cô ấy là bạn tôi. Cô ấy là bác sĩ.",
+          "audio": { "text": "She is my friend. She is a doctor.", "storage_path": null }
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "s4",
+      "exercise": {
+        "kind": "mcq",
+        "prompt_vi": "Chọn từ đúng để điền vào chỗ trống.",
+        "sentence_en": "He ___ a student.",
+        "options": ["am", "is", "are"],
+        "answer_index": 1,
+        "explanation_vi": "He (anh ấy) là một người, nên dùng is: He is a student."
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "s5",
+      "exercise": {
+        "kind": "fill_blank",
+        "prompt_vi": "Gõ từ còn thiếu (am, is hoặc are).",
+        "sentence_en": "We ___ from Vietnam.",
+        "accepted_answers": ["are"],
+        "explanation_vi": "We (chúng tôi) là nhiều người, nên dùng are: We are from Vietnam."
+      }
+    },
+    {
+      "type": "say_it",
+      "id": "s6",
+      "heading_vi": "Đọc to theo mẫu",
+      "sentences": [
+        { "text": "Hello. I am Lan.", "storage_path": null },
+        { "text": "I am a nurse.", "storage_path": null },
+        { "text": "I am from Hanoi.", "storage_path": null }
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "s7",
+      "exercise": {
+        "kind": "translate_vi_en",
+        "prompt_vi": "Dịch câu sau sang tiếng Anh.",
+        "source_vi": "Tôi là kỹ sư.",
+        "reference_answers": ["I am an engineer.", "I'm an engineer."],
+        "explanation_vi": "Đừng quên am sau I, và dùng an trước từ bắt đầu bằng nguyên âm: an engineer."
+      }
+    },
+    {
+      "type": "summary",
+      "id": "s8",
+      "heading_vi": "Ghi nhớ",
+      "points_vi": [
+        "I → am. He / She / It → is. You / We / They → are.",
+        "Câu giới thiệu luôn cần to be: I am a teacher (không nói I teacher).",
+        "Mẫu giới thiệu 3 câu: I am + tên. I am a/an + nghề. I am from + quê."
+      ]
+    }
+  ],
+  "meta": {
+    "prompt_version": "human_reference",
+    "model": "none",
+    "source_chunk_ids": ["G001", "T01"],
+    "authored_by": "human"
+  }
+}

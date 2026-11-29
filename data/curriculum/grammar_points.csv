@@ -1,0 +1,38 @@
+id,level,sort_order,name_vi,name_en,prerequisite,source
+G001,A1,1,"Động từ to be khẳng định (am / is / are)","to be: affirmative",,Tự biên soạn — công ty sở hữu
+G002,A1,2,"To be phủ định và câu hỏi (isn't / Are you…?)","to be: negative and questions",G001,Tự biên soạn — công ty sở hữu
+G003,A1,3,"Đại từ nhân xưng chủ ngữ (I, you, he, she…)","Subject pronouns",,Tự biên soạn — công ty sở hữu
+G004,A1,4,"Tính từ sở hữu (my, your, his, her…)","Possessive adjectives",G003,Tự biên soạn — công ty sở hữu
+G005,A1,5,"Mạo từ a / an","Articles a / an",,Tự biên soạn — công ty sở hữu
+G006,A1,6,"Danh từ số nhiều (-s, -es, bất quy tắc)","Plural nouns",G005,Tự biên soạn — công ty sở hữu
+G007,A1,7,"This / that / these / those","Demonstratives",G006,Tự biên soạn — công ty sở hữu
+G008,A1,8,"There is / there are","There is / there are",G006,Tự biên soạn — công ty sở hữu
+G009,A1,9,"Have / has (sở hữu)","have / has for possession",G003,Tự biên soạn — công ty sở hữu
+G010,A1,10,"Hiện tại đơn khẳng định (thêm -s với he/she/it)","Present simple: affirmative",G003,Tự biên soạn — công ty sở hữu
+G011,A1,11,"Hiện tại đơn phủ định và câu hỏi (do / does)","Present simple: negative and questions",G010,Tự biên soạn — công ty sở hữu
+G012,A1,12,"Trạng từ tần suất (always, usually, never…)","Adverbs of frequency",G010,Tự biên soạn — công ty sở hữu
+G013,A1,13,"Câu hỏi Wh- (what, where, who, when, how)","Wh- questions",G002,Tự biên soạn — công ty sở hữu
+G014,A1,14,"Can / can't (khả năng, xin phép)","can / can't",G003,Tự biên soạn — công ty sở hữu
+G015,A1,15,"Giới từ nơi chốn (in, on, at, next to, under)","Prepositions of place",G008,Tự biên soạn — công ty sở hữu
+G016,A1,16,"Giới từ thời gian (in, on, at)","Prepositions of time",,Tự biên soạn — công ty sở hữu
+G017,A1,17,"Câu mệnh lệnh (Open…, Don't…)","Imperatives",,Tự biên soạn — công ty sở hữu
+G018,A1,18,"Like / love / hate + V-ing","like / love / hate + -ing",G010,Tự biên soạn — công ty sở hữu
+G019,A1,19,"Hiện tại tiếp diễn (am / is / are + V-ing)","Present continuous",G001,Tự biên soạn — công ty sở hữu
+G020,A1,20,"Danh từ đếm được / không đếm được, some / any","Countable and uncountable nouns, some / any",G006,Tự biên soạn — công ty sở hữu
+G021,A1,21,"How much / how many","How much / how many",G020,Tự biên soạn — công ty sở hữu
+G022,A1,22,"Sở hữu cách 's (Lan's phone)","Possessive 's",G004,Tự biên soạn — công ty sở hữu
+G023,A1,23,"Đại từ tân ngữ (me, him, her, us, them)","Object pronouns",G003,Tự biên soạn — công ty sở hữu
+G024,A1,24,"Quá khứ của to be (was / were)","Past simple of to be",G002,Tự biên soạn — công ty sở hữu
+G025,A1,25,"Quá khứ đơn động từ có quy tắc (-ed)","Past simple: regular verbs",G024,Tự biên soạn — công ty sở hữu
+G026,A2,26,"Quá khứ đơn động từ bất quy tắc","Past simple: irregular verbs",G025,Tự biên soạn — công ty sở hữu
+G027,A2,27,"Quá khứ đơn phủ định và câu hỏi (did)","Past simple: negative and questions",G026,Tự biên soạn — công ty sở hữu
+G028,A2,28,"Be going to (dự định)","be going to for plans",G019,Tự biên soạn — công ty sở hữu
+G029,A2,29,"Will (dự đoán, quyết định tức thời, hứa)","will",G010,Tự biên soạn — công ty sở hữu
+G030,A2,30,"So sánh hơn (-er / more)","Comparatives",G001,Tự biên soạn — công ty sở hữu
+G031,A2,31,"So sánh nhất (-est / most)","Superlatives",G030,Tự biên soạn — công ty sở hữu
+G032,A2,32,"Hiện tại hoàn thành với ever / never","Present perfect for experience",G026,Tự biên soạn — công ty sở hữu
+G033,A2,33,"Must / have to (bắt buộc)","must / have to",G014,Tự biên soạn — công ty sở hữu
+G034,A2,34,"Should (lời khuyên)","should for advice",G014,Tự biên soạn — công ty sở hữu
+G035,A2,35,"Liên từ and, but, because, so","Conjunctions",,Tự biên soạn — công ty sở hữu
+G036,A2,36,"Trạng từ cách thức (-ly)","Adverbs of manner",G010,Tự biên soạn — công ty sở hữu
+G037,A2,37,"Would like (lời mời, gọi món lịch sự)","would like",G014,Tự biên soạn — công ty sở hữu

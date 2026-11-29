@@ -1,0 +1,257 @@
+id,word,pos,meaning_vi,level,topic_id,source
+V0001,I,pron,tôi,A1,T00,Tự biên soạn — công ty sở hữu
+V0002,you,pron,bạn,A1,T00,Tự biên soạn — công ty sở hữu
+V0003,he,pron,"anh ấy, ông ấy",A1,T00,Tự biên soạn — công ty sở hữu
+V0004,she,pron,"cô ấy, bà ấy",A1,T00,Tự biên soạn — công ty sở hữu
+V0005,it,pron,nó,A1,T00,Tự biên soạn — công ty sở hữu
+V0006,we,pron,"chúng tôi, chúng ta",A1,T00,Tự biên soạn — công ty sở hữu
+V0007,they,pron,họ,A1,T00,Tự biên soạn — công ty sở hữu
+V0008,me,pron,tôi (tân ngữ),A1,T00,Tự biên soạn — công ty sở hữu
+V0009,him,pron,anh ấy (tân ngữ),A1,T00,Tự biên soạn — công ty sở hữu
+V0010,her,pron,cô ấy (tân ngữ); của cô ấy,A1,T00,Tự biên soạn — công ty sở hữu
+V0011,us,pron,chúng tôi (tân ngữ),A1,T00,Tự biên soạn — công ty sở hữu
+V0012,them,pron,họ (tân ngữ),A1,T00,Tự biên soạn — công ty sở hữu
+V0013,my,det,của tôi,A1,T00,Tự biên soạn — công ty sở hữu
+V0014,your,det,của bạn,A1,T00,Tự biên soạn — công ty sở hữu
+V0015,his,det,của anh ấy,A1,T00,Tự biên soạn — công ty sở hữu
+V0016,its,det,của nó,A1,T00,Tự biên soạn — công ty sở hữu
+V0017,our,det,của chúng tôi,A1,T00,Tự biên soạn — công ty sở hữu
+V0018,their,det,của họ,A1,T00,Tự biên soạn — công ty sở hữu
+V0019,be,verb,"là, thì, ở",A1,T00,Tự biên soạn — công ty sở hữu
+V0020,am,verb,là (đi với I),A1,T00,Tự biên soạn — công ty sở hữu
+V0021,is,verb,là (đi với he/she/it),A1,T00,Tự biên soạn — công ty sở hữu
+V0022,are,verb,là (đi với you/we/they),A1,T00,Tự biên soạn — công ty sở hữu
+V0023,was,verb,"đã là (quá khứ, I/he/she/it)",A1,T00,Tự biên soạn — công ty sở hữu
+V0024,were,verb,"đã là (quá khứ, you/we/they)",A1,T00,Tự biên soạn — công ty sở hữu
+V0025,not,adv,không,A1,T00,Tự biên soạn — công ty sở hữu
+V0026,a,det,một (trước phụ âm),A1,T00,Tự biên soạn — công ty sở hữu
+V0027,an,det,một (trước nguyên âm),A1,T00,Tự biên soạn — công ty sở hữu
+V0028,the,det,"cái, con, người (đã xác định)",A1,T00,Tự biên soạn — công ty sở hữu
+V0029,this,det,"này, cái này",A1,T00,Tự biên soạn — công ty sở hữu
+V0030,that,det,"kia, cái kia",A1,T00,Tự biên soạn — công ty sở hữu
+V0031,these,det,những cái này,A1,T00,Tự biên soạn — công ty sở hữu
+V0032,those,det,những cái kia,A1,T00,Tự biên soạn — công ty sở hữu
+V0033,and,conj,và,A1,T00,Tự biên soạn — công ty sở hữu
+V0034,but,conj,nhưng,A1,T00,Tự biên soạn — công ty sở hữu
+V0035,or,conj,hoặc,A1,T00,Tự biên soạn — công ty sở hữu
+V0036,because,conj,bởi vì,A1,T00,Tự biên soạn — công ty sở hữu
+V0037,so,conj,vì vậy,A1,T00,Tự biên soạn — công ty sở hữu
+V0038,in,prep,"trong, ở",A1,T00,Tự biên soạn — công ty sở hữu
+V0039,on,prep,"trên, vào (ngày)",A1,T00,Tự biên soạn — công ty sở hữu
+V0040,at,prep,"ở, tại, lúc",A1,T00,Tự biên soạn — công ty sở hữu
+V0041,from,prep,từ,A1,T00,Tự biên soạn — công ty sở hữu
+V0042,to,prep,"đến, tới",A1,T00,Tự biên soạn — công ty sở hữu
+V0043,with,prep,với,A1,T00,Tự biên soạn — công ty sở hữu
+V0044,for,prep,"cho, trong (khoảng thời gian)",A1,T00,Tự biên soạn — công ty sở hữu
+V0045,of,prep,của,A1,T00,Tự biên soạn — công ty sở hữu
+V0046,next to,prep,bên cạnh,A1,T00,Tự biên soạn — công ty sở hữu
+V0047,under,prep,bên dưới,A1,T00,Tự biên soạn — công ty sở hữu
+V0048,what,pron,cái gì,A1,T00,Tự biên soạn — công ty sở hữu
+V0049,where,adv,ở đâu,A1,T00,Tự biên soạn — công ty sở hữu
+V0050,who,pron,ai,A1,T00,Tự biên soạn — công ty sở hữu
+V0051,when,adv,khi nào,A1,T00,Tự biên soạn — công ty sở hữu
+V0052,how,adv,như thế nào,A1,T00,Tự biên soạn — công ty sở hữu
+V0053,how old,phrase,bao nhiêu tuổi,A1,T00,Tự biên soạn — công ty sở hữu
+V0054,yes,adv,"vâng, có",A1,T00,Tự biên soạn — công ty sở hữu
+V0055,no,adv,không,A1,T00,Tự biên soạn — công ty sở hữu
+V0056,very,adv,rất,A1,T00,Tự biên soạn — công ty sở hữu
+V0057,too,adv,cũng; quá,A1,T00,Tự biên soạn — công ty sở hữu
+V0058,here,adv,ở đây,A1,T00,Tự biên soạn — công ty sở hữu
+V0059,there,adv,ở đó,A1,T00,Tự biên soạn — công ty sở hữu
+V0060,can,verb,có thể,A1,T00,Tự biên soạn — công ty sở hữu
+V0061,do,verb,làm; trợ động từ,A1,T00,Tự biên soạn — công ty sở hữu
+V0062,does,verb,trợ động từ (he/she/it),A1,T00,Tự biên soạn — công ty sở hữu
+V0063,have,verb,có,A1,T00,Tự biên soạn — công ty sở hữu
+V0064,has,verb,có (he/she/it),A1,T00,Tự biên soạn — công ty sở hữu
+V0065,hello,interj,xin chào,A1,T01,Tự biên soạn — công ty sở hữu
+V0066,hi,interj,chào,A1,T01,Tự biên soạn — công ty sở hữu
+V0067,goodbye,interj,tạm biệt,A1,T01,Tự biên soạn — công ty sở hữu
+V0068,bye,interj,"chào nhé, tạm biệt",A1,T01,Tự biên soạn — công ty sở hữu
+V0069,please,adv,"làm ơn, vui lòng",A1,T01,Tự biên soạn — công ty sở hữu
+V0070,thank you,phrase,cảm ơn,A1,T01,Tự biên soạn — công ty sở hữu
+V0071,thanks,interj,cảm ơn,A1,T01,Tự biên soạn — công ty sở hữu
+V0072,sorry,adj,xin lỗi,A1,T01,Tự biên soạn — công ty sở hữu
+V0073,excuse me,phrase,xin lỗi (khi gọi ai đó),A1,T01,Tự biên soạn — công ty sở hữu
+V0074,nice to meet you,phrase,rất vui được gặp bạn,A1,T01,Tự biên soạn — công ty sở hữu
+V0075,name,noun,tên,A1,T01,Tự biên soạn — công ty sở hữu
+V0076,first name,noun,tên (gọi),A1,T01,Tự biên soạn — công ty sở hữu
+V0077,last name,noun,họ,A1,T01,Tự biên soạn — công ty sở hữu
+V0078,age,noun,tuổi,A1,T01,Tự biên soạn — công ty sở hữu
+V0079,year,noun,năm,A1,T01,Tự biên soạn — công ty sở hữu
+V0080,old,adj,già; (… tuổi),A1,T01,Tự biên soạn — công ty sở hữu
+V0081,young,adj,trẻ,A1,T01,Tự biên soạn — công ty sở hữu
+V0082,country,noun,đất nước,A1,T01,Tự biên soạn — công ty sở hữu
+V0083,city,noun,thành phố,A1,T01,Tự biên soạn — công ty sở hữu
+V0084,town,noun,thị trấn,A1,T01,Tự biên soạn — công ty sở hữu
+V0085,village,noun,làng,A1,T01,Tự biên soạn — công ty sở hữu
+V0086,live,verb,sống,A1,T01,Tự biên soạn — công ty sở hữu
+V0087,come,verb,đến,A1,T01,Tự biên soạn — công ty sở hữu
+V0088,friend,noun,bạn bè,A1,T01,Tự biên soạn — công ty sở hữu
+V0089,man,noun,người đàn ông,A1,T01,Tự biên soạn — công ty sở hữu
+V0090,woman,noun,người phụ nữ,A1,T01,Tự biên soạn — công ty sở hữu
+V0091,people,noun,người (số nhiều),A1,T01,Tự biên soạn — công ty sở hữu
+V0092,person,noun,người,A1,T01,Tự biên soạn — công ty sở hữu
+V0093,Vietnamese,adj,người Việt; tiếng Việt,A1,T01,Tự biên soạn — công ty sở hữu
+V0094,English,noun,tiếng Anh,A1,T01,Tự biên soạn — công ty sở hữu
+V0095,language,noun,ngôn ngữ,A1,T01,Tự biên soạn — công ty sở hữu
+V0096,speak,verb,nói (một ngôn ngữ),A1,T01,Tự biên soạn — công ty sở hữu
+V0097,learn,verb,học,A1,T01,Tự biên soạn — công ty sở hữu
+V0098,married,adj,đã kết hôn,A1,T01,Tự biên soạn — công ty sở hữu
+V0099,single,adj,độc thân,A1,T01,Tự biên soạn — công ty sở hữu
+V0100,phone number,noun,số điện thoại,A1,T01,Tự biên soạn — công ty sở hữu
+V0101,email,noun,thư điện tử,A1,T01,Tự biên soạn — công ty sở hữu
+V0102,address,noun,địa chỉ,A1,T01,Tự biên soạn — công ty sở hữu
+V0103,happy,adj,vui,A1,T01,Tự biên soạn — công ty sở hữu
+V0104,fine,adj,"khỏe, ổn",A1,T01,Tự biên soạn — công ty sở hữu
+V0105,good,adj,tốt,A1,T01,Tự biên soạn — công ty sở hữu
+V0106,morning,noun,buổi sáng,A1,T01,Tự biên soạn — công ty sở hữu
+V0107,afternoon,noun,buổi chiều,A1,T01,Tự biên soạn — công ty sở hữu
+V0108,evening,noun,buổi tối,A1,T01,Tự biên soạn — công ty sở hữu
+V0109,Mr,noun,ông (trước họ),A1,T01,Tự biên soạn — công ty sở hữu
+V0110,Ms,noun,"bà, cô (trước họ)",A1,T01,Tự biên soạn — công ty sở hữu
+V0111,family,noun,gia đình,A1,T02,Tự biên soạn — công ty sở hữu
+V0112,mother,noun,mẹ,A1,T02,Tự biên soạn — công ty sở hữu
+V0113,father,noun,bố,A1,T02,Tự biên soạn — công ty sở hữu
+V0114,parents,noun,bố mẹ,A1,T02,Tự biên soạn — công ty sở hữu
+V0115,son,noun,con trai,A1,T02,Tự biên soạn — công ty sở hữu
+V0116,daughter,noun,con gái,A1,T02,Tự biên soạn — công ty sở hữu
+V0117,child,noun,"đứa trẻ, con",A1,T02,Tự biên soạn — công ty sở hữu
+V0118,children,noun,"những đứa trẻ, các con",A1,T02,Tự biên soạn — công ty sở hữu
+V0119,brother,noun,"anh trai, em trai",A1,T02,Tự biên soạn — công ty sở hữu
+V0120,sister,noun,"chị gái, em gái",A1,T02,Tự biên soạn — công ty sở hữu
+V0121,husband,noun,chồng,A1,T02,Tự biên soạn — công ty sở hữu
+V0122,wife,noun,vợ,A1,T02,Tự biên soạn — công ty sở hữu
+V0123,grandmother,noun,bà,A1,T02,Tự biên soạn — công ty sở hữu
+V0124,grandfather,noun,ông,A1,T02,Tự biên soạn — công ty sở hữu
+V0125,baby,noun,em bé,A1,T02,Tự biên soạn — công ty sở hữu
+V0126,boy,noun,cậu bé,A1,T02,Tự biên soạn — công ty sở hữu
+V0127,girl,noun,cô bé,A1,T02,Tự biên soạn — công ty sở hữu
+V0128,love,verb,yêu,A1,T02,Tự biên soạn — công ty sở hữu
+V0129,big,adj,"to, lớn",A1,T02,Tự biên soạn — công ty sở hữu
+V0130,small,adj,nhỏ,A1,T02,Tự biên soạn — công ty sở hữu
+V0131,tall,adj,cao,A1,T02,Tự biên soạn — công ty sở hữu
+V0132,short,adj,thấp; ngắn,A1,T02,Tự biên soạn — công ty sở hữu
+V0133,kind,adj,tốt bụng,A1,T02,Tự biên soạn — công ty sở hữu
+V0134,beautiful,adj,đẹp,A1,T02,Tự biên soạn — công ty sở hữu
+V0135,house,noun,ngôi nhà,A1,T02,Tự biên soạn — công ty sở hữu
+V0136,home,noun,nhà (nơi mình sống),A1,T02,Tự biên soạn — công ty sở hữu
+V0137,dog,noun,con chó,A1,T02,Tự biên soạn — công ty sở hữu
+V0138,cat,noun,con mèo,A1,T02,Tự biên soạn — công ty sở hữu
+V0139,job,noun,công việc,A1,T03,Tự biên soạn — công ty sở hữu
+V0140,work,verb,làm việc,A1,T03,Tự biên soạn — công ty sở hữu
+V0141,work,noun,"công việc, chỗ làm",A1,T03,Tự biên soạn — công ty sở hữu
+V0142,company,noun,công ty,A1,T03,Tự biên soạn — công ty sở hữu
+V0143,office,noun,văn phòng,A1,T03,Tự biên soạn — công ty sở hữu
+V0144,boss,noun,sếp,A1,T03,Tự biên soạn — công ty sở hữu
+V0145,manager,noun,quản lý,A1,T03,Tự biên soạn — công ty sở hữu
+V0146,colleague,noun,đồng nghiệp,A1,T03,Tự biên soạn — công ty sở hữu
+V0147,team,noun,nhóm,A1,T03,Tự biên soạn — công ty sở hữu
+V0148,teacher,noun,giáo viên,A1,T03,Tự biên soạn — công ty sở hữu
+V0149,student,noun,"học sinh, sinh viên",A1,T03,Tự biên soạn — công ty sở hữu
+V0150,doctor,noun,bác sĩ,A1,T03,Tự biên soạn — công ty sở hữu
+V0151,nurse,noun,y tá,A1,T03,Tự biên soạn — công ty sở hữu
+V0152,engineer,noun,kỹ sư,A1,T03,Tự biên soạn — công ty sở hữu
+V0153,driver,noun,tài xế,A1,T03,Tự biên soạn — công ty sở hữu
+V0154,farmer,noun,nông dân,A1,T03,Tự biên soạn — công ty sở hữu
+V0155,worker,noun,công nhân,A1,T03,Tự biên soạn — công ty sở hữu
+V0156,accountant,noun,kế toán,A1,T03,Tự biên soạn — công ty sở hữu
+V0157,salesperson,noun,nhân viên bán hàng,A1,T03,Tự biên soạn — công ty sở hữu
+V0158,designer,noun,nhà thiết kế,A1,T03,Tự biên soạn — công ty sở hữu
+V0159,developer,noun,lập trình viên,A1,T03,Tự biên soạn — công ty sở hữu
+V0160,cook,noun,đầu bếp,A1,T03,Tự biên soạn — công ty sở hữu
+V0161,police officer,noun,cảnh sát,A1,T03,Tự biên soạn — công ty sở hữu
+V0162,shop,noun,cửa hàng,A1,T03,Tự biên soạn — công ty sở hữu
+V0163,factory,noun,nhà máy,A1,T03,Tự biên soạn — công ty sở hữu
+V0164,hospital,noun,bệnh viện,A1,T03,Tự biên soạn — công ty sở hữu
+V0165,school,noun,trường học,A1,T03,Tự biên soạn — công ty sở hữu
+V0166,bank,noun,ngân hàng,A1,T03,Tự biên soạn — công ty sở hữu
+V0167,restaurant,noun,nhà hàng,A1,T03,Tự biên soạn — công ty sở hữu
+V0168,hotel,noun,khách sạn,A1,T03,Tự biên soạn — công ty sở hữu
+V0169,computer,noun,máy tính,A1,T03,Tự biên soạn — công ty sở hữu
+V0170,phone,noun,điện thoại,A1,T03,Tự biên soạn — công ty sở hữu
+V0171,meeting,noun,cuộc họp,A1,T03,Tự biên soạn — công ty sở hữu
+V0172,busy,adj,bận,A1,T03,Tự biên soạn — công ty sở hữu
+V0173,new,adj,mới,A1,T03,Tự biên soạn — công ty sở hữu
+V0174,customer,noun,khách hàng,A1,T03,Tự biên soạn — công ty sở hữu
+V0175,help,verb,giúp đỡ,A1,T03,Tự biên soạn — công ty sở hữu
+V0176,make,verb,"làm, tạo ra",A1,T03,Tự biên soạn — công ty sở hữu
+V0177,sell,verb,bán,A1,T03,Tự biên soạn — công ty sở hữu
+V0178,write,verb,viết,A1,T03,Tự biên soạn — công ty sở hữu
+V0179,read,verb,đọc,A1,T03,Tự biên soạn — công ty sở hữu
+V0180,one,num,một,A1,T04,Tự biên soạn — công ty sở hữu
+V0181,two,num,hai,A1,T04,Tự biên soạn — công ty sở hữu
+V0182,three,num,ba,A1,T04,Tự biên soạn — công ty sở hữu
+V0183,four,num,bốn,A1,T04,Tự biên soạn — công ty sở hữu
+V0184,five,num,năm,A1,T04,Tự biên soạn — công ty sở hữu
+V0185,six,num,sáu,A1,T04,Tự biên soạn — công ty sở hữu
+V0186,seven,num,bảy,A1,T04,Tự biên soạn — công ty sở hữu
+V0187,eight,num,tám,A1,T04,Tự biên soạn — công ty sở hữu
+V0188,nine,num,chín,A1,T04,Tự biên soạn — công ty sở hữu
+V0189,ten,num,mười,A1,T04,Tự biên soạn — công ty sở hữu
+V0190,eleven,num,mười một,A1,T04,Tự biên soạn — công ty sở hữu
+V0191,twelve,num,mười hai,A1,T04,Tự biên soạn — công ty sở hữu
+V0192,twenty,num,hai mươi,A1,T04,Tự biên soạn — công ty sở hữu
+V0193,thirty,num,ba mươi,A1,T04,Tự biên soạn — công ty sở hữu
+V0194,hundred,num,trăm,A1,T04,Tự biên soạn — công ty sở hữu
+V0195,thousand,num,nghìn,A1,T04,Tự biên soạn — công ty sở hữu
+V0196,time,noun,thời gian; giờ,A1,T04,Tự biên soạn — công ty sở hữu
+V0197,o'clock,adv,giờ đúng,A1,T04,Tự biên soạn — công ty sở hữu
+V0198,hour,noun,giờ (khoảng thời gian),A1,T04,Tự biên soạn — công ty sở hữu
+V0199,minute,noun,phút,A1,T04,Tự biên soạn — công ty sở hữu
+V0200,day,noun,ngày,A1,T04,Tự biên soạn — công ty sở hữu
+V0201,week,noun,tuần,A1,T04,Tự biên soạn — công ty sở hữu
+V0202,month,noun,tháng,A1,T04,Tự biên soạn — công ty sở hữu
+V0203,today,adv,hôm nay,A1,T04,Tự biên soạn — công ty sở hữu
+V0204,tomorrow,adv,ngày mai,A1,T04,Tự biên soạn — công ty sở hữu
+V0205,yesterday,adv,hôm qua,A1,T04,Tự biên soạn — công ty sở hữu
+V0206,now,adv,bây giờ,A1,T04,Tự biên soạn — công ty sở hữu
+V0207,Monday,noun,thứ Hai,A1,T04,Tự biên soạn — công ty sở hữu
+V0208,Tuesday,noun,thứ Ba,A1,T04,Tự biên soạn — công ty sở hữu
+V0209,Wednesday,noun,thứ Tư,A1,T04,Tự biên soạn — công ty sở hữu
+V0210,Thursday,noun,thứ Năm,A1,T04,Tự biên soạn — công ty sở hữu
+V0211,Friday,noun,thứ Sáu,A1,T04,Tự biên soạn — công ty sở hữu
+V0212,Saturday,noun,thứ Bảy,A1,T04,Tự biên soạn — công ty sở hữu
+V0213,Sunday,noun,Chủ nhật,A1,T04,Tự biên soạn — công ty sở hữu
+V0214,weekend,noun,cuối tuần,A1,T04,Tự biên soạn — công ty sở hữu
+V0215,birthday,noun,sinh nhật,A1,T04,Tự biên soạn — công ty sở hữu
+V0216,first,num,thứ nhất,A1,T04,Tự biên soạn — công ty sở hữu
+V0217,get up,verb,thức dậy,A1,T05,Tự biên soạn — công ty sở hữu
+V0218,wake up,verb,tỉnh giấc,A1,T05,Tự biên soạn — công ty sở hữu
+V0219,go,verb,đi,A1,T05,Tự biên soạn — công ty sở hữu
+V0220,go to bed,phrase,đi ngủ,A1,T05,Tự biên soạn — công ty sở hữu
+V0221,sleep,verb,ngủ,A1,T05,Tự biên soạn — công ty sở hữu
+V0222,eat,verb,ăn,A1,T05,Tự biên soạn — công ty sở hữu
+V0223,drink,verb,uống,A1,T05,Tự biên soạn — công ty sở hữu
+V0224,breakfast,noun,bữa sáng,A1,T05,Tự biên soạn — công ty sở hữu
+V0225,lunch,noun,bữa trưa,A1,T05,Tự biên soạn — công ty sở hữu
+V0226,dinner,noun,bữa tối,A1,T05,Tự biên soạn — công ty sở hữu
+V0227,coffee,noun,cà phê,A1,T05,Tự biên soạn — công ty sở hữu
+V0228,tea,noun,trà,A1,T05,Tự biên soạn — công ty sở hữu
+V0229,water,noun,nước,A1,T05,Tự biên soạn — công ty sở hữu
+V0230,rice,noun,"cơm, gạo",A1,T05,Tự biên soạn — công ty sở hữu
+V0231,take a shower,phrase,tắm (vòi sen),A1,T05,Tự biên soạn — công ty sở hữu
+V0232,brush teeth,phrase,đánh răng,A1,T05,Tự biên soạn — công ty sở hữu
+V0233,start,verb,bắt đầu,A1,T05,Tự biên soạn — công ty sở hữu
+V0234,finish,verb,"kết thúc, làm xong",A1,T05,Tự biên soạn — công ty sở hữu
+V0235,watch,verb,xem,A1,T05,Tự biên soạn — công ty sở hữu
+V0236,TV,noun,ti vi,A1,T05,Tự biên soạn — công ty sở hữu
+V0237,listen,verb,nghe,A1,T05,Tự biên soạn — công ty sở hữu
+V0238,music,noun,âm nhạc,A1,T05,Tự biên soạn — công ty sở hữu
+V0239,cook,verb,nấu ăn,A1,T05,Tự biên soạn — công ty sở hữu
+V0240,clean,verb,dọn dẹp,A1,T05,Tự biên soạn — công ty sở hữu
+V0241,walk,verb,đi bộ,A1,T05,Tự biên soạn — công ty sở hữu
+V0242,drive,verb,lái xe,A1,T05,Tự biên soạn — công ty sở hữu
+V0243,motorbike,noun,xe máy,A1,T05,Tự biên soạn — công ty sở hữu
+V0244,bus,noun,xe buýt,A1,T05,Tự biên soạn — công ty sở hữu
+V0245,car,noun,ô tô,A1,T05,Tự biên soạn — công ty sở hữu
+V0246,early,adj,sớm,A1,T05,Tự biên soạn — công ty sở hữu
+V0247,late,adj,muộn,A1,T05,Tự biên soạn — công ty sở hữu
+V0248,every day,phrase,mỗi ngày,A1,T05,Tự biên soạn — công ty sở hữu
+V0249,always,adv,luôn luôn,A1,T05,Tự biên soạn — công ty sở hữu
+V0250,usually,adv,thường thường,A1,T05,Tự biên soạn — công ty sở hữu
+V0251,often,adv,thường,A1,T05,Tự biên soạn — công ty sở hữu
+V0252,sometimes,adv,thỉnh thoảng,A1,T05,Tự biên soạn — công ty sở hữu
+V0253,never,adv,không bao giờ,A1,T05,Tự biên soạn — công ty sở hữu
+V0254,then,adv,sau đó,A1,T05,Tự biên soạn — công ty sở hữu
+V0255,after,prep,sau khi,A1,T05,Tự biên soạn — công ty sở hữu
+V0256,before,prep,trước khi,A1,T05,Tự biên soạn — công ty sở hữu
